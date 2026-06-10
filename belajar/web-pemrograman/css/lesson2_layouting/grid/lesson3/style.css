@@ -1,0 +1,74 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: bisque;
+    padding-top: 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.container {
+    width: 80%;
+    height: 600px;
+    background-color: rgb(241, 241, 223);
+    border: 3px solid rgb(82, 80, 80);
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+    grid-template-rows: repeat(3, 150px);
+    /* grid alignment */
+    /* ngatur kiri horizon */
+    /* justify-items: start; */
+    /* tengah horizon */
+    /* justify-items: center; */
+    /* ngatur kanan horizon */
+    /* justify-items: end; */
+    /* pengaturan default */
+    /* justify-items: stretch; */
+
+    /* ngatur item ke atas vertikal */
+    /* align-items: start; */
+
+    /* ngatur item ke tengah vertikal */
+    /* align-items: center; */
+
+    /* ngatur item kebaawah vertikal */
+    /* align-items: end; */
+
+    /* ngatur item /default */
+    /* align-items: stretch; */
+
+    /* place-items: gabungan align-item dan justify-item */
+
+    /* justify-content: ngatur seluruh item dan akan terlihat ketika item tidak memenuhi ukuran container */
+
+    /* align-content:  */
+
+    /* place-content: gabungan align-item dan justify-content */
+
+    /* buat jaga jaga */
+    grid-auto-rows: 50px;
+    grid-auto-columns: 1fr;
+    /* -------------------- */
+}
+
+.items:nth-child(even) {
+    background-color: rgb(10, 115, 129);
+    font-size: 3rem;
+    width: 200px;
+    height: 100px;
+}
+
+.items:nth-child(odd) {
+    background-color: rgb(23, 163, 116);
+    font-size: 3rem;
+    width: 100px;
+    height: 100px;
+}

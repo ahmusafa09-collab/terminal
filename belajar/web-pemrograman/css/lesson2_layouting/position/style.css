@@ -1,0 +1,31 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 100dvw;
+    height: 100dvh;
+}
+
+.box-nav {
+    width: 800px;
+    height: 200px;
+    background-color: skyblue;
+    
+    position: relative;
+    top: 0px;
+    left: 50px;
+
+}
+/* z index */
+/* pastikan gunakan position relatif pada induk sebelum menggunakan posotion absolut */
+.box-nav h2 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+} 

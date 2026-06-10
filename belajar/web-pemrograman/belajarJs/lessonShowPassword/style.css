@@ -1,0 +1,68 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to right, blue, lightblue);
+}
+
+.container {
+    width: 350px;
+    height: 250px;
+    border: 2px solid gray;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-color: aliceblue;
+}
+
+.container h1 {
+    font-size: medium;
+}
+
+.btn-submit {
+    width: 150px;
+    height: 40px;
+    border-radius: 10px;
+}
+
+.input-password {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding-left: 10px;
+}
+
+.input-password input {
+    width: 180px;
+    height: 40px;
+    border: 2px solid gray;
+    padding-left: 10px;
+}
+
+.input-password button {
+    width: 40px;
+    height: 40px;
+    border: 2px solid gray;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}

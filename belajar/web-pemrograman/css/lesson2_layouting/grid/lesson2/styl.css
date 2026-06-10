@@ -1,0 +1,89 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding: 4rem;
+    background-color: beige;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.container {
+    width: 80%;
+    display: grid;
+    /* grid-template-rows: 80px 120px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: 
+    "header header header"
+    "sidebar content content"
+    "footer footer footer"; */
+
+    grid-template: "header header header" 80px "sidebar content content" "footer footer footer";
+    /* ga aktif */
+    grid-auto-rows: 50px;
+
+    /* cara lama */
+    /* grid-column-gap: 20px;
+    grid-row-gap: 60px;
+    grid-gap: 60px 20px; */
+
+    /* caRA baru */
+    /* column-gap: 50px;
+    row-gap: 60px; */
+    gap: 20px 60px;
+                        
+}
+
+.item:nth-child(odd) {
+    background-color: blue;
+    color: white;
+}
+
+.item:nth-child(even) {
+    background-color: blueviolet;
+    color: white;
+}
+
+.header {
+    background-color: skyblue;
+    font-size: 2rem;
+    grid-area: header;
+}
+
+.sidebar {
+     background-color: rgb(9, 128, 175);
+    font-size: 2rem;
+    grid-area: sidebar;
+}
+
+.content {
+     background-color: rgb(18, 156, 36);
+    font-size: 2rem;
+    grid-area: content;
+}
+
+.footer {
+     background-color: rgb(149, 180, 8);
+    font-size: 2rem;
+    grid-area: footer;
+}
+
+@media  screen and (max-width: 667) {
+    .container {
+    width: 80%;
+    display: grid;
+    grid-template-rows: 80px 120px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: 
+    "header header header"
+    "sidebar content content"
+    "footer footer footer";
+    }
+}

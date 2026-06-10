@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .box {
+            width: 250px;
+            height: 250px;
+            border-radius: 20px;
+            border: 2px solid gray;
+        }
+    </style>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="body">
+    <!-- <h1 id="judul">Lesson DON</h1> -->
+    <!-- <p id="dess">oke</p> -->
+
+
+
+
+
+<!-- latihan -->
+ <h3 id="subJudul"></h3>
+ <p id="text"></p>
+
+
+
+ <!-- materi25 november -->
+
+    <p>Dom get getElementByTagname</p>
+    <button id="btn1">click</button>
+
+    <div class="box"></div>
+    <button id="btn2">Click</button>
+
+    <h4>index 1</h4>
+    <h4>index 2</h4>
+    <h4>index 3</h4>
+    <h4>index 4</h4>
+    <button id="btn3">Click</button>
+
+    <script >
+
+        // let judul = document.getElementById("judul")
+        // console.log(judul)
+
+        // judul.innerText = "belajar document object model"
+
+        // let desciption = document.getElementById("dess")
+        // desciption.innerText = ("dom itu menyenangkan")
+
+        // judul.style.color = "red"
+        
+        // let subJudul = document.getElementById("subJudul")
+        
+        
+        // setTimeout (() => {
+        //     subJudul.innerText =("Belajar Js Bersama")
+        //     subJudul.style.color = "gold"
+        // },3000)
+
+        // let text = document.getElementById("text")
+        // text.innerText = ("dengan bersama akan lebih menyenangkan")
+        // text.style.color = "green"
+
+        // body.style.display = "flex"
+        // body.style.flexDirection = "column"
+        // body.style.justifyContent = "center"
+        // body.style.alignItems = "center"
+        // body.style.gap = "0px"
+                
+//materi 25 nov 2025
+
+        document.getElementById("btn1").addEventListener("click", function() {
+            const tagP = document.getElementsByTagName("p");
+
+            tagP[1].innerText = "Content berubah dengan getElementByTagname";
+        })
+
+        document.getElementById("btn2").addEventListener("click", function() {
+            const removeBGColor = document.getElementsByClassName("box")[0];
+
+            removeBGColor.style.backgroundColor = "red";
+            removeBGColor.style.borderColor = "blue"
+        })
+    
+        document.getElementById("btn3").addEventListener("click", function() {
+            const loop = document.querySelectorAll("h4");
+
+            loop.forEach((p, i) => {
+                p.style.color = "green"
+                p.innerText = `texs diubah ${i +1}`
+            })
+
+            // alert('teks di ubah')
+            // loop.innerText = "ini index yng di ubah";
+            
+        })
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>

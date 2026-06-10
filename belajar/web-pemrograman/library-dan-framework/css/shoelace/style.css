@@ -1,0 +1,22 @@
+body {
+    background-color: white;
+}
+
+button {
+    padding: 0.7rem 1rem;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    border: 1px solid rgb(102, 102, 245);
+    color: blue;
+    cursor: pointer;
+}
+
+button:hover {
+    color: rgb(255, 255, 255);
+    background-color: blue;
+}
+
+button:active {
+    background-color: rgb(125, 164, 248);
+    border: 1px solid rgb(125, 164, 248);
+}

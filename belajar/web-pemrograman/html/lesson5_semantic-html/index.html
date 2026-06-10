@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Lesson5: menulis semantic di html</title>
+</head>
+<body>
+    <!-- element wrapper -->
+    <!-- 1. Div (Division) -->
+
+    <div>
+       <h1>Biodataku</h1>
+       <p>Nama: Musafa</p> 
+       <img src="" alt="wajahku">
+       <a href="aku"></a>
+    </div>
+
+    <!-- 2. span -->
+     
+        <h1>Heading</h1>
+        <span style="font-size: 32px; font-weight: bold;" >heading 1 </span>
+
+        <hr>
+
+        <!-- semantic HTML -->
+
+        <header>
+            <nav>
+                <ul>
+                    <a href="#">Home</a>
+                    <a href="#">About</a>
+                    <a href="#">Contact</a>
+                </ul>
+            </nav>
+        </header>
+        <br>
+        <!-- non semantic -->
+        <div aria-label="header" id="header">
+            <span id="navigasi" aria-label="navigasi" role="navigation">
+                <img src="" alt="Logo Aplikasi">
+                <ul>
+                    <a href="">Home</a>
+                    <a href="">About</a>
+                    <a href="">Contact</a>
+                </ul>
+            </span>
+        </div>
+
+</body>
+</html>
